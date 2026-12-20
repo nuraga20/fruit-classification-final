@@ -1,6 +1,6 @@
 # Fruit5 | Fruit classification under domain shift
 
-**Nurbergen Agadil** · DSSC5113 Deep Learning · Individual project, Option A
+ · Individual project, Option A
 
 How much performance does a fruit classifier lose when it moves from studio images to phone photos? Can its confidence tell us when to withhold a prediction?
 
