@@ -1,0 +1,40 @@
+{
+  "version": "v4_ce_fast_100",
+  "source": "https://github.com/fruits-360/fruits-360-100x100.git",
+  "commit": {
+    "100x100": "4a3e02797b3c954df5e694d521017fb6d0191152"
+  },
+  "classes": [
+    "apple",
+    "banana",
+    "orange",
+    "mandarin",
+    "pear"
+  ],
+  "seeds": [
+    17,
+    42,
+    83
+  ],
+  "size": 224,
+  "batch": 32,
+  "epochs": 15,
+  "cap": {
+    "train": 1500,
+    "val": 500
+  },
+  "subset_seed": 2026,
+  "loss": "CrossEntropy",
+  "limited_groups": [
+    "mandarin"
+  ],
+  "patience": 4,
+  "rates": {
+    "cnn": 0.001,
+    "resnet18": 0.0001
+  },
+  "train_tf": "Compose(\n    CommonResolution(100 -> 224)\n    RandomHorizontalFlip(p=0.5)\n    RandomRotation(degrees=[-20.0, 20.0], interpolation=nearest, expand=False, fill=255)\n    ColorJitter(brightness=(0.8, 1.2), contrast=(0.8, 1.2), saturation=(0.85, 1.15), hue=(-0.025, 0.025))\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)",
+  "eval_tf": "Compose(\n    CommonResolution(100 -> 224)\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130"
+}

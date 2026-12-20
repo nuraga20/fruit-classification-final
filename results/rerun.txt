@@ -1,0 +1,1 @@
+Colab GPU: run sections 1–5 then 6–7. Use the commit below in Fruit5_CE/100x100_commit.txt. {'100x100': '4a3e02797b3c954df5e694d521017fb6d0191152'}
